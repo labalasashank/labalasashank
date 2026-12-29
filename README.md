@@ -17,6 +17,36 @@
 
 ---
 
+## 💻 Terminal
+
+```bash
+$ whoami
+labalasashank
+
+sashank@vvitu:~$ neofetch
+        ┌─────────────┐   sashank@vvitu
+        │  ┌───────┐  │   ─────────────────────────────
+        │  │  ECE  │  │   Name:       Labala Sashank
+        │  └───────┘  │   Education:  B.Tech ECE '29, VVITU
+        └─────────────┘   Focus:      VLSI & Embedded Systems
+                          Location:   Srikakulam / Guntur, India
+                          Languages:  Verilog · Embedded C
+                          Hardware:   ESP32
+                          Learning:   PCB design (currently learning)
+                          Projects:   MineSafe — SIH 2026
+                                      Traffic Light Controller
+                          Status:     Seeking remote internships
+                                      (VLSI / Embedded Systems)
+                          Portfolio:  https://sashanklabala.vercel.app/
+                          LinkedIn:   https://www.linkedin.com/in/labalasashank/
+                          YouTube:    https://www.youtube.com/@SASHANKYOUTUBER107
+
+sashank@vvitu:~$ █
+```
+
+[Portfolio](https://sashanklabala.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/labalasashank/) · [YouTube](https://www.youtube.com/@SASHANKYOUTUBER107)
+
+
 ## 👋 About Me
 
 I'm a **2nd-year B.Tech ECE student at VVITU (Class of 2029)**, based in **Srikakulam, Andhra Pradesh**, focused on **VLSI & semiconductors**, **embedded systems**, and **IoT**.
