@@ -112,8 +112,8 @@ My portfolio site — projects, skills and certifications in one place.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=labalasashank&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="Labala Sashank's GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=labalasashank&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165" />
+<img src="https://github-stats-extended.vercel.app/api?username=labalasashank&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="Labala Sashank's GitHub stats" height="165" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=labalasashank&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165" />
 
 <br />
 
