@@ -19,6 +19,12 @@
 
 ## 💻 Terminal
 
+<p align="center"><img src="assets/terminal-profile.svg" width="100%" alt="Terminal profile — Labala Sashank, B.Tech ECE '29 at VVITU, VLSI and Embedded Systems" /></p>
+
+<p align="center"><img src="assets/system-info.svg" width="100%" alt="System information — Labala Sashank, Srikakulam / Guntur, India, seeking remote internships" /></p>
+
+<p align="center"><img src="assets/skills-bar.svg" width="100%" alt="Skills — Verilog, Embedded C, ESP32, Python, Git, MATLAB" /></p>
+
 ```bash
 $ whoami
 labalasashank
