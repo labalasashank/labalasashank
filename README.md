@@ -10,6 +10,8 @@
 <a href="https://www.linkedin.com/in/labalasashank/"><img src="https://img.shields.io/badge/LinkedIn-Labala_Sashank-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.youtube.com/@SASHANKYOUTUBER107"><img src="https://img.shields.io/badge/YouTube-SASHANK-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <img src="https://komarev.com/ghpvc/?username=labalasashank&label=Profile%20views&color=2c5364&style=for-the-badge" alt="Profile views" />
+<a href="https://github.com/labalasashank?tab=followers"><img src="https://img.shields.io/github/followers/labalasashank?label=Followers&style=for-the-badge&color=203a43&logo=github" alt="GitHub followers" /></a>
+<a href="https://github.com/labalasashank?tab=repositories"><img src="https://img.shields.io/github/stars/labalasashank?label=Total%20Stars&style=for-the-badge&color=2C9CDB&logo=github" alt="Total GitHub stars" /></a>
 
 </div>
 
@@ -108,6 +110,19 @@ My portfolio site — projects, skills and certifications in one place.
 
 ---
 
+## 🏅 Certifications
+
+<div align="center">
+
+![MATLAB Certified](https://img.shields.io/badge/MATLAB_Certified-MathWorks-e16737?style=for-the-badge&logo=mathworks&logoColor=white)
+![Quantum Fundamentals](https://img.shields.io/badge/Quantum_Fundamentals-WISER-6f42c1?style=for-the-badge&logoColor=white)
+![Oracle Java Programmer](https://img.shields.io/badge/Oracle_Java_Programmer-CodeChef-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![AI Tools Workshop](https://img.shields.io/badge/AI_Tools_Workshop-Be10x-2c5364?style=for-the-badge&logoColor=white)
+
+</div>
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -118,6 +133,24 @@ My portfolio site — projects, skills and certifications in one place.
 <br />
 
 <img src="https://streak-stats.demolab.com/?user=labalasashank&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=labalasashank&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/labalasashank/labalasashank/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/labalasashank/labalasashank/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/labalasashank/labalasashank/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
