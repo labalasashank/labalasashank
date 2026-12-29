@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Terminal profile of Labala Sashank">
+<rect width="900" height="520" rx="14" fill="#0a0f1e"/>
+<rect width="900" height="44" rx="14" fill="#111a30"/>
+<rect y="30" width="900" height="14" fill="#111a30"/>
+<circle cx="28" cy="22" r="7" fill="#ff5f57"/><circle cx="52" cy="22" r="7" fill="#febc2e"/><circle cx="76" cy="22" r="7" fill="#28c840"/>
+<text x="450" y="28" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#8b9bb4">sashank@vvitu: ~/profile — neofetch</text>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#22d3ee" xml:space="preserve">
+<text x="36" y="92">$ whoami</text>
+</g>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#4ade80" xml:space="preserve">
+<text x="36" y="132">      _|_|_|_|_|_|_|_</text>
+<text x="36" y="156">     |  .-----------.  |</text>
+<text x="36" y="180">  ---| |  .-"""""-.  | |---</text>
+<text x="36" y="204">  ---| | /  _   _  \ | |---</text>
+<text x="36" y="228">  ---| | | (o) (o) | | |---</text>
+<text x="36" y="252">  ---| | |   ___   | | |---</text>
+<text x="36" y="276">  ---| | |  \___/  | | |---</text>
+<text x="36" y="300">  ---| |  '-.....-'  | |---</text>
+<text x="36" y="324">     |  '-----------'  |</text>
+<text x="36" y="348">      |_|_|_|_|_|_|_|</text>
+<text x="36" y="384" fill="#22d3ee">        [ ECE CHIP ]</text>
+<text x="36" y="416" fill="#facc15">  Verilog · Embedded C · ESP32</text>
+</g>
+<g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17">
+<text x="430" y="92" fill="#4ade80" font-weight="bold">sashank@vvitu</text>
+<text x="430" y="116" fill="#475569">------------------------------</text>
+<text x="430" y="148"><tspan fill="#22d3ee">Name:      </tspan><tspan fill="#e2e8f0">Labala Sashank</tspan></text>
+<text x="430" y="178"><tspan fill="#22d3ee">GitHub:    </tspan><tspan fill="#e2e8f0">@labalasashank</tspan></text>
+<text x="430" y="208"><tspan fill="#22d3ee">Education: </tspan><tspan fill="#e2e8f0">B.Tech ECE '29, VVITU</tspan></text>
+<text x="430" y="238"><tspan fill="#22d3ee">Focus:     </tspan><tspan fill="#e2e8f0">VLSI &amp; Embedded Systems</tspan></text>
+<text x="430" y="268"><tspan fill="#22d3ee">Location:  </tspan><tspan fill="#e2e8f0">Srikakulam / Guntur, India</tspan></text>
+<text x="430" y="298"><tspan fill="#22d3ee">Languages: </tspan><tspan fill="#e2e8f0">Verilog · Embedded C</tspan></text>
+<text x="430" y="328"><tspan fill="#22d3ee">Hardware:  </tspan><tspan fill="#e2e8f0">ESP32</tspan></text>
+<text x="430" y="358"><tspan fill="#22d3ee">Learning:  </tspan><tspan fill="#facc15">PCB design (currently learning)</tspan></text>
+<text x="430" y="388"><tspan fill="#22d3ee">Projects:  </tspan><tspan fill="#e2e8f0">MineSafe — SIH 2026</tspan></text>
+<text x="430" y="414"><tspan fill="#22d3ee">           </tspan><tspan fill="#e2e8f0">Traffic Light Controller</tspan></text>
+<text x="430" y="444"><tspan fill="#22d3ee">Status:    </tspan><tspan fill="#4ade80">Seeking remote internships</tspan></text>
+<text x="36" y="482" fill="#4ade80">sashank@vvitu:~$ <tspan fill="#e2e8f0">█</tspan></text>
+</g>
+</svg>
