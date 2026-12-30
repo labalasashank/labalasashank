@@ -69,7 +69,7 @@ My portfolio site — projects, skills and certifications in one place.
     </td>
     <td width="50%" valign="top">
 
-### 🎯 What I'm Building Towards
+<h3>⚡ <a href="https://github.com/labalasashank/digital-logic-playground">Digital Logic Playground</a></h3><p>Gates, truth tables, K-Map solver and animated 1011 FSM detector, built for ECE interview prep.</p><ul><li><strong>Live:</strong> <a href="https://sashankeceplayground.vercel.app">sashankeceplayground.vercel.app</a></li><li><strong>Code:</strong> <a href="https://github.com/labalasashank/digital-logic-playground">github.com/labalasashank/digital-logic-playground</a></li><li><strong>Status:</strong> ✅ Live</li></ul></td></tr><tr><td colspan="2" valign="top"><h3>🎯 What I'm Building Towards</h3>
 
 - Deeper Verilog / digital-design projects with testbenches
 - ESP32-based embedded & IoT prototypes
